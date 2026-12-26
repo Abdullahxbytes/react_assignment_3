@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.impeccable/
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store

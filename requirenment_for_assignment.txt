@@ -1,0 +1,25 @@
+Assignment No. 3: React-Based Web Application
+1. Objective
+Develop a functional and interactive web application using JavaScript and React.
+2. Choose One Application Area
+Choose one of the following or propose your own idea:
+1.	Social Media: View posts, search profiles and interact with content.
+2.	E-Commerce: Browse, search and filter products, view details and manage a shopping cart.
+3.	Education / Student Portal: Manage student records, explore courses or display academic information.
+3. Development Requirements
+Your application must demonstrate:
+•	JavaScript: Functions, arrow functions, arrays, objects, map(), filter(), find(), destructuring and spread operator.
+•	React: JSX, reusable components, props, useState, lists, keys and conditional rendering.
+•	User Interaction: Forms, controlled inputs and event handling.
+•	API Integration: Fetch data from a public API using useEffect; handle loading and error states.
+•	Navigation and Shared Data: React Router (at least two pages) and Context API.
+Design: Use CSS or Bootstrap to create a responsive, user-friendly and functional application.
+4. Submission Requirements
+Submit the following:
+1.	GitHub Repository: Upload the complete React project to GitHub and share the repository link. Include a README.md with project details and running instructions.
+2.	Live Application: Deploy your project using Vercel or Netlify and share the publicly accessible application URL.
+3.	Project Report (PDF): Include project title, student information, brief description, main features, concepts implemented, API used and screenshots of the application.
+5. Important Instructions
+•	Both GitHub and live application links are compulsory.
+•	Ensure that the application works correctly and both links are accessible.
+•	Submit the source code link, live application link and PDF report before the deadline.
